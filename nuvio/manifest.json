@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
   "name": "Telugu #1 & Multi-Audio Dubbed Nuvio Repo",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Curated Nuvio provider repository with Telugu (te) as #1 audio preference across all multi-language dubbed movies, series, and anime.",
   "author": "241fa18462-Tarun",
   "scrapers": [
@@ -431,6 +431,69 @@
         "tv"
       ],
       "filename": "providers/peerflix.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "te"
+      ]
+    },
+    {
+      "id": "hdhub",
+      "name": "HdHub",
+      "description": "HdHub Stremio Bridge",
+      "version": "1.0.7",
+      "author": "Tarun",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hdhub.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "te"
+      ]
+    },
+    {
+      "id": "torrentio_telugu",
+      "name": "Torrentio (Telugu)",
+      "description": "Torrentio with Telugu language filter",
+      "version": "0.0.15",
+      "author": "Tarun",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/torrentio_telugu.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "te"
+      ]
+    },
+    {
+      "id": "mediafusion",
+      "name": "MediaFusion",
+      "description": "MediaFusion ElfHosted Stremio Bridge",
+      "version": "1.0.0",
+      "author": "Tarun",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/mediafusion.js",
       "enabled": true,
       "formats": [
         "mkv",

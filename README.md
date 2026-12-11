@@ -30,7 +30,7 @@ https://your-hosted-stremio-addon.example.com/manifest.json
 ## Included CloudStream Providers (26)
 `AllMovieLandProvider`, `AnimeDekhoProvider`, `Animedubhindi`, `AnimePahe`, `Animesalt`, `Aniworld`, `Anizone`, `Cinemacity`, `DudeFilms`, `Fivemovierulz`, `FourKHDHub`, `HDhub4u`, `Hdmovie2`, `HiAnime`, `Hindmoviez`, `MassTamilanProvider`, `MovieBoxProvider`, `Movies4u`, `MoviesDrive`, `MultiMoviesProvider`, `TamilMV`, `ToonHub`, `Toonstream`, `UHDmoviesProvider`, `VegaMovies`, `XonProvider`
 
-## Included Nuvio Providers (13)
-`4KHDHub`, `AllMovieLand`, `AnimePahe`, `AniZone`, `Castle`, `CinemaCity`, `HDHub4u`, `HiAnime`, `MalluMV`, `MovieBlast`, `MovieBox`, `MoviesDrive`, `UHDMovies`
+## Included Nuvio Providers (21)
+`MalluMV`, `MovieBox`, `MovieBlast`, `NetMirror`, `CinemaCity`, `Castle`, `AllMovieLand`, `StreamFlix`, `MoviesMod`, `DooFlix`, `LS2AllAnimes`, `Einthusan`, `MoviesDrive`, `4KHDHub`, `AnimeSalt`, `Torrentio`, `CNCVerse`, `Nuvibox`, `Comet`, `WebStreamr`, `Peerflix`
 
 **Note:** Individual titles and audio tracks depend on each upstream provider. Check available audio tracks in the player.

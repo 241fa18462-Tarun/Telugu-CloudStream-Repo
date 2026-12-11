@@ -4,7 +4,34 @@ import urllib.request
 from pathlib import Path
 
 UPSTREAM = "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/plugins.json"
-ALLOWED = {"TamilMV", "XonProvider"}
+ALLOWED = {
+    "AllMovieLandProvider",
+    "AnimeDekhoProvider",
+    "Animedubhindi",
+    "AnimePahe",
+    "Animesalt",
+    "Aniworld",
+    "Anizone",
+    "Cinemacity",
+    "DudeFilms",
+    "Fivemovierulz",
+    "FourKHDHub",
+    "HDhub4u",
+    "Hdmovie2",
+    "HiAnime",
+    "Hindmoviez",
+    "MassTamilanProvider",
+    "MovieBoxProvider",
+    "Movies4u",
+    "MoviesDrive",
+    "MultiMoviesProvider",
+    "TamilMV",
+    "ToonHub",
+    "Toonstream",
+    "UHDmoviesProvider",
+    "VegaMovies",
+    "XonProvider",
+}
 
 req = urllib.request.Request(UPSTREAM, headers={"User-Agent": "Telugu-CloudStream-Repo-builder"})
 with urllib.request.urlopen(req, timeout=30) as response:

@@ -1,12 +1,36 @@
 # Telugu CloudStream Repository
 
-A separate CloudStream repository index with Telugu-supporting providers selected from the public Phisher extensions build.
+A separate CloudStream repository index with selected providers from the public Phisher extensions build (`phisher98/cloudstream-extensions-phisher`).
 
-## Included providers
-- **TamilMV** — provider description lists Telugu among its movie languages.
-- **XonProvider** — provider description lists Telugu and supports movies, series and anime.
+## Included providers (26)
+- `AllMovieLandProvider`
+- `AnimeDekhoProvider`
+- `Animedubhindi`
+- `AnimePahe`
+- `Animesalt`
+- `Aniworld`
+- `Anizone`
+- `Cinemacity`
+- `DudeFilms`
+- `Fivemovierulz`
+- `FourKHDHub`
+- `HDhub4u`
+- `Hdmovie2`
+- `HiAnime`
+- `Hindmoviez`
+- `MassTamilanProvider`
+- `MovieBoxProvider`
+- `Movies4u`
+- `MoviesDrive`
+- `MultiMoviesProvider`
+- `TamilMV`
+- `ToonHub`
+- `Toonstream`
+- `UHDmoviesProvider`
+- `VegaMovies`
+- `XonProvider`
 
-**Audio limitation:** This is a Telugu-supporting provider shortlist, not a guaranteed Telugu-audio-only filter. Individual titles may not have Telugu audio. Check available audio tracks in the player.
+**Note:** Individual titles and audio tracks depend on each upstream provider. Check available audio tracks in the player.
 
 ## Install
 Add this repository URL in CloudStream:

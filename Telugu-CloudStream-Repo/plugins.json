@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/TamilMV.cs3",
+    "status": 1,
+    "version": 7,
+    "name": "TamilMV",
+    "internalName": "TamilMV",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "Tamil, Telugu, Hindi, Malayalam, Kannada & English movies",
+    "fileSize": 300897,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "ta",
+    "tvTypes": [
+      "Movie"
+    ],
+    "iconUrl": "https://www.1tamilmv.fr/uploads/monthly_2026_04/logo.png.a2fe3a46dd23c8b4b3798642925294b9.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-8f5236603286afaa602c995f517e4e4570878c31af03ef863caa9f83501be98c"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/XonProvider.cs3",
+    "status": 1,
+    "version": 12,
+    "name": "XonProvider",
+    "internalName": "XonProvider",
+    "authors": [
+      "Phisher98"
+    ],
+    "description": "Tamil, Hindi, Telugu, English and Japanese; movies, series and anime",
+    "fileSize": 216824,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "language": "hi",
+    "tvTypes": [
+      "TvSeries",
+      "Movie",
+      "Anime"
+    ],
+    "iconUrl": "https://play-lh.googleusercontent.com/zVq_wAus2snoO-ggyI6IomlsCzfybAozQOGYpBrv71r1--rOYOYWsr_N7DWwVp9t7ro=s248-rw",
+    "apiVersion": 1,
+    "fileHash": "sha256-2d2ffedc01d0cc33a3949d3322d4fb0c0cedf563f36c0becfddb718d1b260470"
+  }
+]

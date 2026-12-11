@@ -18,11 +18,29 @@ Paste this URL into **Nuvio → Settings → Plugins → Add Repository**:
 https://raw.githubusercontent.com/241fa18462-Tarun/Telugu-CloudStream-Repo/main/nuvio/manifest.json
 ```
 
-### 3. Stremio (HTTP Addon Server Required)
-> **Note:** Stremio cannot load a static GitHub Raw `manifest.json` (like `nuvio/manifest.json`) because Stremio addons require a live HTTP server implementing `/manifest.json` and `/stream/:type/:id.json` endpoints.  
-> To use Nuvio/CloudStream-style providers in Stremio, deploy a Stremio addon server (e.g., on Vercel or Cloudflare Workers) and paste its hosted `manifest.json` URL into **Stremio → Addons → Community Addons**:
+### 3. Stremio / Nuvio Stremio Addons (`stremio/addons.json`)
+Paste each `manifest.json` URL below into **Stremio → Addons → Community Addons** (or **Nuvio → Settings → Addons**):
+
+- **CNCVerse Bridge · CNC:**
 ```text
-https://your-hosted-stremio-addon.example.com/manifest.json
+https://cncverse.dpdns.org/u/p_xjoip0qcm5ts/manifest.json
+```
+- **HdHub:**
+```text
+https://hdhub.thevolecitor.qzz.io/eyJ0b3Jib3giOiJ1bnNldCIsInF1YWxpdGllcyI6IjIxNjBwLDEwODBwLDcyMHAsNDgwcCIsInNvcnQiOiJhc2MiLCJtcSI6MSwibXAiOjEwLCJjYXRhbG9ncyI6IiJ9/manifest.json
+```
+- **Torrentio (Telugu):**
+```text
+https://torrentio.strem.fun/sort=size|language=telugu|qualityfilter=brremux,hdrall,dolbyvision,dolbyvisionwithhdr,threed,4k|sizefilter=8/manifest.json
+```
+- **AIOMetadata | ElfHosted:**
+```text
+https://aiometadata.elfhosted.com/stremio/af250263-a0c1-4f63-ad98-af86b224f2fc/manifest.json
+```
+
+Addon index JSON:
+```text
+https://raw.githubusercontent.com/241fa18462-Tarun/Telugu-CloudStream-Repo/main/stremio/addons.json
 ```
 
 ---

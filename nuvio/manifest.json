@@ -441,5 +441,43 @@
         "te"
       ]
     }
+  ],
+  "stremioAddons": [
+    {
+      "id": "com.cncverse.stremiobridge.pxjoip0qcm5ts",
+      "name": "CNCVerse Bridge · CNC",
+      "version": "2.166.9813",
+      "manifestUrl": "https://cncverse.dpdns.org/u/p_xjoip0qcm5ts/manifest.json",
+      "contentLanguage": [
+        "te"
+      ]
+    },
+    {
+      "id": "com.stremio.HdHub",
+      "name": "HdHub",
+      "version": "1.0.7",
+      "manifestUrl": "https://hdhub.thevolecitor.qzz.io/eyJ0b3Jib3giOiJ1bnNldCIsInF1YWxpdGllcyI6IjIxNjBwLDEwODBwLDcyMHAsNDgwcCIsInNvcnQiOiJhc2MiLCJtcSI6MSwibXAiOjEwLCJjYXRhbG9ncyI6IiJ9/manifest.json",
+      "contentLanguage": [
+        "te"
+      ]
+    },
+    {
+      "id": "com.stremio.torrentio.addon",
+      "name": "Torrentio (Telugu)",
+      "version": "0.0.15",
+      "manifestUrl": "https://torrentio.strem.fun/sort=size|language=telugu|qualityfilter=brremux,hdrall,dolbyvision,dolbyvisionwithhdr,threed,4k|sizefilter=8/manifest.json",
+      "contentLanguage": [
+        "te"
+      ]
+    },
+    {
+      "id": "aio-metadata",
+      "name": "AIOMetadata | ElfHosted",
+      "version": "4.2.3",
+      "manifestUrl": "https://aiometadata.elfhosted.com/stremio/af250263-a0c1-4f63-ad98-af86b224f2fc/manifest.json",
+      "contentLanguage": [
+        "te"
+      ]
+    }
   ]
 }

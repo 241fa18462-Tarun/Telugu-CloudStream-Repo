@@ -21,9 +21,9 @@ https://raw.githubusercontent.com/241fa18462-Tarun/Telugu-CloudStream-Repo/main/
 ### 3. Stremio / Nuvio Stremio Addons (`stremio/addons.json`)
 Paste each `manifest.json` URL below into **Stremio → Addons → Community Addons** (or **Nuvio → Settings → Addons**):
 
-- **CNCVerse Bridge · CNC:**
+- **CNCVerse Bridge · Main:**
 ```text
-https://cncverse.dpdns.org/u/p_xjoip0qcm5ts/manifest.json
+https://cncverse.dpdns.org/u/p_aqtldsy1hn6o/manifest.json
 ```
 - **HdHub:**
 ```text
@@ -48,6 +48,18 @@ https://mediafusion.elfhosted.com/D-1jTtxwsI665BaiY9-jdXefi8yOE_Ny7t4XJBft74CVSF
 - **WebStreamr (Masoko Telugu):**
 ```text
 https://mc.masoko.net/%7B%22multi%22%3A%22on%22%2C%22te%22%3A%22on%22%2C%22mediaFlowProxyUrl%22%3A%22%22%2C%22mediaFlowProxyPassword%22%3A%22%22%7D/manifest.json
+```
+- **Hyper (te):**
+```text
+https://hyper.stravo.site/local:te:@display=list/manifest.json
+```
+- **PencariMovie (30GB):**
+```text
+https://stream1.pencarimovie.com/eyJ2IjoxLCJjIjoxLCJlIjpbInBtX2ZpbGVzX3llYXIiLCJwbV9tb3ZpZXNfamFwYW4iLCJwbV9tb3ZpZXNfa29yZWFuIiwicG1fbW92aWVzX3BoaWxpcHBpbmVzIiwicG1fbW92aWVzX3RoYWkiLCJwbV9zZXJpZXNfamFwYW4iLCJwbV9zZXJpZXNfcGhpbGlwcGluZXMiLCJwbV9zZXJpZXNfdGhhaSIsInBtX3RyZW5kaW5nX2tleXdvcmRzIl0sInMiOnsibGFuZ3VhZ2VzIjp7ImFyYWJpYyI6ZmFsc2UsImJlbmdhbGkiOmZhbHNlLCJidXJtZXNlIjpmYWxzZSwiY2hpbmVzZSI6ZmFsc2UsImN6ZWNoIjpmYWxzZSwiZGFuaXNoIjpmYWxzZSwiZHV0Y2giOmZhbHNlLCJmaW5uaXNoIjpmYWxzZSwiZnJlbmNoIjpmYWxzZSwiZ2VybWFuIjpmYWxzZSwiZ3JlZWsiOmZhbHNlLCJoZWJyZXciOmZhbHNlLCJoaW5kaSI6ZmFsc2UsImh1bmdhcmlhbiI6ZmFsc2UsImluZG8iOmZhbHNlLCJpdGFsaWFuIjpmYWxzZSwia2htZXIiOmZhbHNlLCJrb3JlYW4iOmZhbHNlLCJsYW9zIjpmYWxzZSwibWFsYXkiOmZhbHNlLCJuZXBhbGkiOmZhbHNlLCJub3J3ZWdpYW4iOmZhbHNlLCJwZXJzaWFuIjpmYWxzZSwicG9saXNoIjpmYWxzZSwicG9ydHVndWVzZSI6ZmFsc2UsInJvbWFuaWFuIjpmYWxzZSwicnVzc2lhbiI6ZmFsc2UsInNpbmhhbGEiOmZhbHNlLCJzcGFuaXNoIjpmYWxzZSwic3dlZGlzaCI6ZmFsc2UsInRhZ2Fsb2ciOmZhbHNlLCJ0YW1pbCI6ZmFsc2UsInRoYWkiOmZhbHNlLCJ0dXJraXNoIjpmYWxzZSwidWtyYWluaWFuIjpmYWxzZSwidW5rbm93biI6ZmFsc2UsInVyZHUiOmZhbHNlLCJ2aWV0bmFtZXNlIjpmYWxzZX0sIm1heF9zaXplX2diIjozMH19/manifest.json
+```
+- **PencariMovie (15GB):**
+```text
+https://stream1.pencarimovie.com/eyJ2IjoxLCJjIjoxLCJlIjpbInBtX2ZpbGVzX3llYXIiLCJwbV9tb3ZpZXNfamFwYW4iLCJwbV9tb3ZpZXNfa29yZWFuIiwicG1fbW92aWVzX3BoaWxpcHBpbmVzIiwicG1fbW92aWVzX3RoYWkiLCJwbV9zZXJpZXNfamFwYW4iLCJwbV9zZXJpZXNfcGhpbGlwcGluZXMiLCJwbV9zZXJpZXNfdGhhaSIsInBtX3RyZW5kaW5nX2tleXdvcmRzIl0sInMiOnsibGFuZ3VhZ2VzIjp7ImFyYWJpYyI6ZmFsc2UsImJlbmdhbGkiOmZhbHNlLCJidXJtZXNlIjpmYWxzZSwiY2hpbmVzZSI6ZmFsc2UsImN6ZWNoIjpmYWxzZSwiZGFuaXNoIjpmYWxzZSwiZHV0Y2giOmZhbHNlLCJmaW5uaXNoIjpmYWxzZSwiZnJlbmNoIjpmYWxzZSwiZ2VybWFuIjpmYWxzZSwiZ3JlZWsiOmZhbHNlLCJoZWJyZXciOmZhbHNlLCJoaW5kaSI6ZmFsc2UsImh1bmdhcmlhbiI6ZmFsc2UsImluZG8iOmZhbHNlLCJpdGFsaWFuIjpmYWxzZSwia2htZXIiOmZhbHNlLCJrb3JlYW4iOmZhbHNlLCJsYW9zIjpmYWxzZSwibWFsYXkiOmZhbHNlLCJuZXBhbGkiOmZhbHNlLCJub3J3ZWdpYW4iOmZhbHNlLCJwZXJzaWFuIjpmYWxzZSwicG9saXNoIjpmYWxzZSwicG9ydHVndWVzZSI6ZmFsc2UsInJvbWFuaWFuIjpmYWxzZSwicnVzc2lhbiI6ZmFsc2UsInNpbmhhbGEiOmZhbHNlLCJzcGFuaXNoIjpmYWxzZSwic3dlZGlzaCI6ZmFsc2UsInRhZ2Fsb2ciOmZhbHNlLCJ0YW1pbCI6ZmFsc2UsInRoYWkiOmZhbHNlLCJ0dXJraXNoIjpmYWxzZSwidWtyYWluaWFuIjpmYWxzZSwidW5rbm93biI6ZmFsc2UsInVyZHUiOmZhbHNlLCJ2aWV0bmFtZXNlIjpmYWxzZSwiZW5nbGlzaCI6ZmFsc2UsImphcGFuZXNlIjpmYWxzZSwiZHViYmVkIjpmYWxzZX0sIm1heF9zaXplX2diIjoxNSwicXVhbGl0aWVzIjp7InJlbXV4IjpmYWxzZX19fQ/manifest.json
 ```
 
 Addon index JSON:

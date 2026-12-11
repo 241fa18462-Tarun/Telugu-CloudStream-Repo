@@ -1,6 +1,6 @@
 "use strict";
 const TMDB_API_KEY = "439c478a771f35c05022f9feabcca01c";
-const BASE_URL = "https://cncverse.dpdns.org/u/p_xjoip0qcm5ts";
+const BASE_URL = "https://cncverse.dpdns.org/u/p_aqtldsy1hn6o";
 const PROVIDER_NAME = "CNCVerse";
 const TRACKERS = [
   "udp://tracker.opentrackr.org:1337/announce",

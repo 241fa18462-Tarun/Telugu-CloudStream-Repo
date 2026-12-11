@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
   "name": "Telugu #1 & Multi-Audio Dubbed Nuvio Repo",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "Curated Nuvio provider repository with Telugu (te) as #1 audio preference across all multi-language dubbed movies, series, and anime.",
   "author": "241fa18462-Tarun",
   "scrapers": [
@@ -503,14 +503,78 @@
       "contentLanguage": [
         "te"
       ]
+    },
+    {
+      "id": "hyper",
+      "name": "Hyper (te)",
+      "description": "Hyper Telugu Stremio Bridge",
+      "version": "1.4.0",
+      "author": "Tarun",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/hyper.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "te"
+      ]
+    },
+    {
+      "id": "pencarimovie_30gb",
+      "name": "PencariMovie (30GB)",
+      "description": "PencariMovie Stremio Bridge (30GB max)",
+      "version": "3.1.9",
+      "author": "Tarun",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/pencarimovie_30gb.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "te"
+      ]
+    },
+    {
+      "id": "pencarimovie_15gb",
+      "name": "PencariMovie (15GB)",
+      "description": "PencariMovie Stremio Bridge (15GB max, no remux)",
+      "version": "3.1.9",
+      "author": "Tarun",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/pencarimovie_15gb.js",
+      "enabled": true,
+      "formats": [
+        "mkv",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "te"
+      ]
     }
   ],
   "stremioAddons": [
     {
-      "id": "com.cncverse.stremiobridge.pxjoip0qcm5ts",
-      "name": "CNCVerse Bridge · CNC",
-      "version": "2.166.9813",
-      "manifestUrl": "https://cncverse.dpdns.org/u/p_xjoip0qcm5ts/manifest.json",
+      "id": "com.cncverse.stremiobridge.paqtldsy1hn6o",
+      "name": "CNCVerse Bridge · Main",
+      "version": "2.166.2653",
+      "manifestUrl": "https://cncverse.dpdns.org/u/p_aqtldsy1hn6o/manifest.json",
       "contentLanguage": [
         "te"
       ]
@@ -565,6 +629,33 @@
       "name": "webstreamr-masoko",
       "version": "0.71.1",
       "manifestUrl": "https://mc.masoko.net/%7B%22multi%22%3A%22on%22%2C%22te%22%3A%22on%22%2C%22mediaFlowProxyUrl%22%3A%22%22%2C%22mediaFlowProxyPassword%22%3A%22%22%7D/manifest.json",
+      "contentLanguage": [
+        "te"
+      ]
+    },
+    {
+      "id": "org.fayallc.hyper",
+      "name": "Hyper (te)",
+      "version": "1.4.0",
+      "manifestUrl": "https://hyper.stravo.site/local:te:@display=list/manifest.json",
+      "contentLanguage": [
+        "te"
+      ]
+    },
+    {
+      "id": "org.pencarimovie.addon.server.e80b5feba89a",
+      "name": "PencariMovie (30GB)",
+      "version": "3.1.9",
+      "manifestUrl": "https://stream1.pencarimovie.com/eyJ2IjoxLCJjIjoxLCJlIjpbInBtX2ZpbGVzX3llYXIiLCJwbV9tb3ZpZXNfamFwYW4iLCJwbV9tb3ZpZXNfa29yZWFuIiwicG1fbW92aWVzX3BoaWxpcHBpbmVzIiwicG1fbW92aWVzX3RoYWkiLCJwbV9zZXJpZXNfamFwYW4iLCJwbV9zZXJpZXNfcGhpbGlwcGluZXMiLCJwbV9zZXJpZXNfdGhhaSIsInBtX3RyZW5kaW5nX2tleXdvcmRzIl0sInMiOnsibGFuZ3VhZ2VzIjp7ImFyYWJpYyI6ZmFsc2UsImJlbmdhbGkiOmZhbHNlLCJidXJtZXNlIjpmYWxzZSwiY2hpbmVzZSI6ZmFsc2UsImN6ZWNoIjpmYWxzZSwiZGFuaXNoIjpmYWxzZSwiZHV0Y2giOmZhbHNlLCJmaW5uaXNoIjpmYWxzZSwiZnJlbmNoIjpmYWxzZSwiZ2VybWFuIjpmYWxzZSwiZ3JlZWsiOmZhbHNlLCJoZWJyZXciOmZhbHNlLCJoaW5kaSI6ZmFsc2UsImh1bmdhcmlhbiI6ZmFsc2UsImluZG8iOmZhbHNlLCJpdGFsaWFuIjpmYWxzZSwia2htZXIiOmZhbHNlLCJrb3JlYW4iOmZhbHNlLCJsYW9zIjpmYWxzZSwibWFsYXkiOmZhbHNlLCJuZXBhbGkiOmZhbHNlLCJub3J3ZWdpYW4iOmZhbHNlLCJwZXJzaWFuIjpmYWxzZSwicG9saXNoIjpmYWxzZSwicG9ydHVndWVzZSI6ZmFsc2UsInJvbWFuaWFuIjpmYWxzZSwicnVzc2lhbiI6ZmFsc2UsInNpbmhhbGEiOmZhbHNlLCJzcGFuaXNoIjpmYWxzZSwic3dlZGlzaCI6ZmFsc2UsInRhZ2Fsb2ciOmZhbHNlLCJ0YW1pbCI6ZmFsc2UsInRoYWkiOmZhbHNlLCJ0dXJraXNoIjpmYWxzZSwidWtyYWluaWFuIjpmYWxzZSwidW5rbm93biI6ZmFsc2UsInVyZHUiOmZhbHNlLCJ2aWV0bmFtZXNlIjpmYWxzZX0sIm1heF9zaXplX2diIjozMH19/manifest.json",
+      "contentLanguage": [
+        "te"
+      ]
+    },
+    {
+      "id": "org.pencarimovie.addon.server.472e3fbb9c47",
+      "name": "PencariMovie (15GB)",
+      "version": "3.1.9",
+      "manifestUrl": "https://stream1.pencarimovie.com/eyJ2IjoxLCJjIjoxLCJlIjpbInBtX2ZpbGVzX3llYXIiLCJwbV9tb3ZpZXNfamFwYW4iLCJwbV9tb3ZpZXNfa29yZWFuIiwicG1fbW92aWVzX3BoaWxpcHBpbmVzIiwicG1fbW92aWVzX3RoYWkiLCJwbV9zZXJpZXNfamFwYW4iLCJwbV9zZXJpZXNfcGhpbGlwcGluZXMiLCJwbV9zZXJpZXNfdGhhaSIsInBtX3RyZW5kaW5nX2tleXdvcmRzIl0sInMiOnsibGFuZ3VhZ2VzIjp7ImFyYWJpYyI6ZmFsc2UsImJlbmdhbGkiOmZhbHNlLCJidXJtZXNlIjpmYWxzZSwiY2hpbmVzZSI6ZmFsc2UsImN6ZWNoIjpmYWxzZSwiZGFuaXNoIjpmYWxzZSwiZHV0Y2giOmZhbHNlLCJmaW5uaXNoIjpmYWxzZSwiZnJlbmNoIjpmYWxzZSwiZ2VybWFuIjpmYWxzZSwiZ3JlZWsiOmZhbHNlLCJoZWJyZXciOmZhbHNlLCJoaW5kaSI6ZmFsc2UsImh1bmdhcmlhbiI6ZmFsc2UsImluZG8iOmZhbHNlLCJpdGFsaWFuIjpmYWxzZSwia2htZXIiOmZhbHNlLCJrb3JlYW4iOmZhbHNlLCJsYW9zIjpmYWxzZSwibWFsYXkiOmZhbHNlLCJuZXBhbGkiOmZhbHNlLCJub3J3ZWdpYW4iOmZhbHNlLCJwZXJzaWFuIjpmYWxzZSwicG9saXNoIjpmYWxzZSwicG9ydHVndWVzZSI6ZmFsc2UsInJvbWFuaWFuIjpmYWxzZSwicnVzc2lhbiI6ZmFsc2UsInNpbmhhbGEiOmZhbHNlLCJzcGFuaXNoIjpmYWxzZSwic3dlZGlzaCI6ZmFsc2UsInRhZ2Fsb2ciOmZhbHNlLCJ0YW1pbCI6ZmFsc2UsInRoYWkiOmZhbHNlLCJ0dXJraXNoIjpmYWxzZSwidWtyYWluaWFuIjpmYWxzZSwidW5rbm93biI6ZmFsc2UsInVyZHUiOmZhbHNlLCJ2aWV0bmFtZXNlIjpmYWxzZSwiZW5nbGlzaCI6ZmFsc2UsImphcGFuZXNlIjpmYWxzZSwiZHViYmVkIjpmYWxzZX0sIm1heF9zaXplX2diIjoxNSwicXVhbGl0aWVzIjp7InJlbXV4IjpmYWxzZX19fQ/manifest.json",
       "contentLanguage": [
         "te"
       ]

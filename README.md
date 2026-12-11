@@ -1,46 +1,36 @@
-# Telugu CloudStream Repository
+# Telugu CloudStream & Nuvio Repository
 
-A separate CloudStream repository index with selected providers from the public Phisher extensions build (`phisher98/cloudstream-extensions-phisher`).
+A repository hosting CloudStream (`.cs3`) and Nuvio (`.js`) provider indexes.
 
-## Included providers (26)
-- `AllMovieLandProvider`
-- `AnimeDekhoProvider`
-- `Animedubhindi`
-- `AnimePahe`
-- `Animesalt`
-- `Aniworld`
-- `Anizone`
-- `Cinemacity`
-- `DudeFilms`
-- `Fivemovierulz`
-- `FourKHDHub`
-- `HDhub4u`
-- `Hdmovie2`
-- `HiAnime`
-- `Hindmoviez`
-- `MassTamilanProvider`
-- `MovieBoxProvider`
-- `Movies4u`
-- `MoviesDrive`
-- `MultiMoviesProvider`
-- `TamilMV`
-- `ToonHub`
-- `Toonstream`
-- `UHDmoviesProvider`
-- `VegaMovies`
-- `XonProvider`
+---
+
+## Quick Copy & Paste
+
+### 1. CloudStream (`repo.json`)
+Paste this URL into **CloudStream → Settings → Extensions → Add Repository**:
+```text
+https://raw.githubusercontent.com/241fa18462-Tarun/Telugu-CloudStream-Repo/main/repo.json
+```
+
+### 2. Nuvio (`nuvio/manifest.json`)
+Paste this URL into **Nuvio → Settings → Plugins → Add Repository**:
+```text
+https://raw.githubusercontent.com/241fa18462-Tarun/Telugu-CloudStream-Repo/main/nuvio/manifest.json
+```
+
+### 3. Stremio (HTTP Addon Server Required)
+> **Note:** Stremio cannot load a static GitHub Raw `manifest.json` (like `nuvio/manifest.json`) because Stremio addons require a live HTTP server implementing `/manifest.json` and `/stream/:type/:id.json` endpoints.  
+> To use Nuvio/CloudStream-style providers in Stremio, deploy a Stremio addon server (e.g., on Vercel or Cloudflare Workers) and paste its hosted `manifest.json` URL into **Stremio → Addons → Community Addons**:
+```text
+https://your-hosted-stremio-addon.example.com/manifest.json
+```
+
+---
+
+## Included CloudStream Providers (26)
+`AllMovieLandProvider`, `AnimeDekhoProvider`, `Animedubhindi`, `AnimePahe`, `Animesalt`, `Aniworld`, `Anizone`, `Cinemacity`, `DudeFilms`, `Fivemovierulz`, `FourKHDHub`, `HDhub4u`, `Hdmovie2`, `HiAnime`, `Hindmoviez`, `MassTamilanProvider`, `MovieBoxProvider`, `Movies4u`, `MoviesDrive`, `MultiMoviesProvider`, `TamilMV`, `ToonHub`, `Toonstream`, `UHDmoviesProvider`, `VegaMovies`, `XonProvider`
+
+## Included Nuvio Providers (13)
+`4KHDHub`, `AllMovieLand`, `AnimePahe`, `AniZone`, `Castle`, `CinemaCity`, `HDHub4u`, `HiAnime`, `MalluMV`, `MovieBlast`, `MovieBox`, `MoviesDrive`, `UHDMovies`
 
 **Note:** Individual titles and audio tracks depend on each upstream provider. Check available audio tracks in the player.
-
-## Install
-Add this repository URL in CloudStream:
-`https://raw.githubusercontent.com/241fa18462-Tarun/Telugu-CloudStream-Repo/main/repo.json`
-
-## Publish
-Upload these files to the root of the public GitHub repository `241fa18462-Tarun/Telugu-CloudStream-Repo` on the `main` branch.
-
-## Refresh provider versions
-Run `python refresh_plugins.py` from this folder, then commit the updated `plugins.json`.
-
-## Separation
-This repository has its own `repo.json` and `plugins.json`. It does not modify or replace the original Phisher Repo. The provider packages remain hosted by their upstream maintainer.

@@ -1,54 +1,65 @@
 "use strict";
-const TMDB_API_KEY = "439c478a771f35c05022f9feabcca01c";
 const BASE_URL = "https://cncverse.dpdns.org/u/p_aqtldsy1hn6o";
+const TMDB_API_KEY = "439c478a771f35c05022f9feabcca01c";
 const PROVIDER_NAME = "CNCVerse";
-const TRACKERS = [
-  "udp://tracker.opentrackr.org:1337/announce",
-  "udp://open.stealth.si:80/announce",
-  "udp://tracker.torrent.eu.org:451/announce"
-];
-
-function buildMagnet(hash) {
-  if (!hash) return "";
-  return "magnet:?xt=urn:btih:" + hash + TRACKERS.map(t => "&tr=" + encodeURIComponent(t)).join("");
-}
 
 async function resolveImdbId(tmdbId, isTv) {
   if (String(tmdbId).startsWith("tt")) return String(tmdbId);
-  const url = "https://api.themoviedb.org/3/" + (isTv ? "tv" : "movie") + "/" + tmdbId + "?api_key=" + TMDB_API_KEY + "&append_to_response=external_ids";
-  const res = await fetch(url);
-  if (!res.ok) return null;
-  const data = await res.json();
-  return (data.external_ids && data.external_ids.imdb_id) || data.imdb_id || null;
+  try {
+    const url = "https://api.themoviedb.org/3/" + (isTv ? "tv" : "movie") + "/" + tmdbId + "?api_key=" + TMDB_API_KEY + "&append_to_response=external_ids";
+    const res = await fetch(url);
+    if (!res.ok) return null;
+    const data = await res.json();
+    return (data.external_ids && data.external_ids.imdb_id) || data.imdb_id || null;
+  } catch (_) {
+    return null;
+  }
+}
+
+async function fetchStreamsForId(id, isTv, season, episode) {
+  const path = isTv
+    ? "/stream/series/" + id + ":" + (season || 1) + ":" + (episode || 1) + ".json"
+    : "/stream/movie/" + id + ".json";
+  try {
+    const res = await fetch(BASE_URL + path, {
+      headers: { "User-Agent": "Mozilla/5.0", "Accept": "application/json" }
+    });
+    if (!res.ok) return [];
+    const data = await res.json();
+    return Array.isArray(data && data.streams) ? data.streams : [];
+  } catch (_) {
+    return [];
+  }
 }
 
 async function getStreams(tmdbId, mediaType = "movie", season = null, episode = null) {
   try {
     const isTv = mediaType === "tv" || mediaType === "series";
     const imdbId = await resolveImdbId(tmdbId, isTv);
-    const id = imdbId || ("tmdb:" + tmdbId);
-    const streamPath = isTv
-      ? "/stream/series/" + id + ":" + (season || 1) + ":" + (episode || 1) + ".json"
-      : "/stream/movie/" + id + ".json";
-    const res = await fetch(BASE_URL + streamPath, {
-      headers: { "User-Agent": "Mozilla/5.0", "Accept": "application/json" }
-    });
-    if (!res.ok) return [];
-    const data = await res.json();
-    if (!data || !Array.isArray(data.streams)) return [];
-    return data.streams.map(s => {
-      const url = s.url || (s.infoHash ? buildMagnet(s.infoHash) : "") || s.externalUrl || "";
-      if (!url) return null;
-      const title = s.title || s.description || s.name || PROVIDER_NAME;
-      const headers = s.behaviorHints && s.behaviorHints.proxyHeaders && s.behaviorHints.proxyHeaders.request
-        ? s.behaviorHints.proxyHeaders.request
-        : undefined;
-      const out = { name: s.name || PROVIDER_NAME, title, description: title, url };
-      if (headers) out.headers = headers;
-      return out;
-    }).filter(Boolean);
+    const ids = [];
+    if (imdbId) ids.push(imdbId);
+    if (!String(tmdbId).startsWith("tt")) ids.push("tmdb:" + tmdbId);
+
+    const batches = await Promise.all(ids.map(id => fetchStreamsForId(id, isTv, season, episode)));
+    const seen = new Set();
+    const out = [];
+
+    for (const list of batches) {
+      for (const s of list) {
+        if (!s || !s.url || seen.has(s.url)) continue;
+        seen.add(s.url);
+        const title = s.title || s.description || s.name || PROVIDER_NAME;
+        const headers = s.behaviorHints && s.behaviorHints.proxyHeaders && s.behaviorHints.proxyHeaders.request
+          ? s.behaviorHints.proxyHeaders.request
+          : undefined;
+        const item = { name: s.name || PROVIDER_NAME, title, description: title, url: s.url };
+        if (headers) item.headers = headers;
+        out.push(item);
+      }
+    }
+    return out;
   } catch (e) {
-    console.error("[" + PROVIDER_NAME + "]", e);
+    console.error("[CNCVerse]", e);
     return [];
   }
 }

@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
   "name": "Telugu #1 & Multi-Audio Dubbed Nuvio Repo",
-  "version": "1.1.3",
+  "version": "1.1.4",
   "description": "Curated Nuvio provider repository with Telugu (te) as #1 audio preference across all multi-language dubbed movies, series, and anime.",
   "author": "241fa18462-Tarun",
   "scrapers": [
